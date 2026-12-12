@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "woollyflared",
+	"version": "${version}",
+	"name": "WoollyFlared",
+	"description": "Built-in cross-platform cloudflared TCP tunnel wrapper for Minecraft with low-latency ping-centric reuse, browser auth support, and customizable launch commands.",
+	"authors": [
+		"WoollyBonsai"
+	],
+	"contact": {
+		"homepage": "https://github.com/WoollyBonsai/WoollyFlared",
+		"sources": "https://github.com/WoollyBonsai/WoollyFlared",
+		"issues": "https://github.com/WoollyBonsai/WoollyFlared/issues"
+	},
+	"license": "GPL-3.0",
+	"icon": "assets/woollyflared/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.woollybonsai.woollyflared.WoollyFlaredClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "woollyflared.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

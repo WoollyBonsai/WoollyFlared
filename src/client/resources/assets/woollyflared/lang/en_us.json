@@ -1,0 +1,21 @@
+{
+  "woollyflared.tunnel_mode.none": "None",
+  "woollyflared.tunnel_mode.cloudflared": "Cloudflared",
+  "woollyflared.dropdown.label": "Tunnel: %s",
+  "woollyflared.options.tunnels": "Tunnels...",
+  "woollyflared.tunnels.title": "WoollyFlared — Tunnels",
+  "woollyflared.tunnels.command_template": "Launch Command Template",
+  "woollyflared.tunnels.extra_args": "Extra Launch Arguments",
+  "woollyflared.tunnels.binary_path": "Custom cloudflared Binary Path (blank = auto)",
+  "woollyflared.tunnels.auto_download": "Auto-Download cloudflared",
+  "woollyflared.tunnels.open_browser": "Open Browser on Auth",
+  "woollyflared.tunnels.keep_alive": "Keep Tunnels Warm",
+  "woollyflared.tunnels.prewarm": "Pre-warm on Server List",
+  "woollyflared.tunnels.idle_timeout": "Idle Timeout",
+  "woollyflared.tunnels.verify_download": "Verify / Download Binary",
+  "woollyflared.tunnels.restart_tunnels": "Restart Tunnels",
+  "woollyflared.tunnels.reset_command": "Reset",
+  "woollyflared.connect.starting": "Starting Cloudflared tunnel...",
+  "woollyflared.connect.auth_required": "Cloudflare Access login required — check your browser",
+  "woollyflared.connect.open_auth": "Open Auth in Browser"
+}
